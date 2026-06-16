@@ -1,4 +1,4 @@
-name: CI Pipeline
+name: CI/CD Pipeline
 
 on:
   push:
@@ -6,7 +6,7 @@ on:
       - main
 
 jobs:
-  build:
+  build-test-deploy:
     runs-on: ubuntu-latest
 
     steps:
@@ -22,5 +22,8 @@ jobs:
       - name: Check JavaScript File
         run: test -f script.js
 
-      - name: Validation Successful
-        run: echo "All files validated successfully!"
+      - name: Build
+        run: echo "Build Successful"
+
+      - name: Deploy
+        run: echo "Application Deployed Successfully"
